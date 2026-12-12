@@ -1,0 +1,24 @@
+{
+  "name": "skills-swap-nhien-unit8",
+  "version": "1.0.0",
+  "description": "Skill Swap is a platform where users can exchange skills and knowledge with one another. Users can share skills they know and learn new skills from other people, creating opportunities for collaboration and personal growth.",
+  "main": "script.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tle2-npu/skills-swap-nhien-unit8.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/tle2-npu/skills-swap-nhien-unit8/issues"
+  },
+  "homepage": "https://github.com/tle2-npu/skills-swap-nhien-unit8#readme",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
